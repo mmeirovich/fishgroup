@@ -31,6 +31,7 @@ import { Navbar } from "@/components/Navbar";
 import { BagVisualHeader } from "@/components/BagVisualHeader";
 import { BagFormModal } from "@/components/BagFormModal";
 import { ConfirmDialog } from "@/components/ConfirmDialog";
+import { AboutFooter } from "@/components/AboutFooter";
 
 type SellerTab = "active" | "full" | "sold";
 
@@ -328,6 +329,7 @@ export function SellerDashboard({
             </form>
           </div>
         </main>
+        <AboutFooter />
       </div>
     );
   }
@@ -753,6 +755,8 @@ export function SellerDashboard({
         variant="danger"
         busy={actionBusy}
       />
+
+      <AboutFooter />
     </div>
   );
 }

@@ -180,6 +180,13 @@ const en = {
   bagUpdatedToast: "\"{title}\" updated.",
   bagDeletedToast: "\"{title}\" deleted.",
   orderRemovedToast: "Order removed.",
+
+  // About footer
+  aboutTitle: "About FishGroup",
+  aboutCredit: "Built by Michael Meirovich to make splitting bulk aquarium fish bags effortless.",
+  aboutOpenSource: "FishGroup is open source on GitHub — everyone is invited to contribute!",
+  aboutWebsiteLink: "michael.meirovich.pro",
+  aboutGithubLink: "Contribute on GitHub",
 };
 
 export type TranslationKey = keyof typeof en;
@@ -338,6 +345,13 @@ const he: Record<TranslationKey, string> = {
   bagUpdatedToast: "״{title}״ עודכנה.",
   bagDeletedToast: "״{title}״ נמחקה.",
   orderRemovedToast: "ההזמנה הוסרה.",
+
+  // About footer
+  aboutTitle: "אודות FishGroup",
+  aboutCredit: "נבנה ע״י מיכאל מאירוביץ כדי להפוך קניות קבוצתיות של דגי נוי לפשוטות והוגנות.",
+  aboutOpenSource: "הפרויקט בקוד פתוח ב-GitHub — כולם מוזמנים לתרום ולהשתתף!",
+  aboutWebsiteLink: "michael.meirovich.pro",
+  aboutGithubLink: "תרמו ב-GitHub",
 };
 
 const fr: Record<TranslationKey, string> = {
@@ -494,6 +508,13 @@ const fr: Record<TranslationKey, string> = {
   bagUpdatedToast: "« {title} » mis à jour.",
   bagDeletedToast: "« {title} » supprimé.",
   orderRemovedToast: "Commande retirée.",
+
+  // About footer
+  aboutTitle: "À propos de FishGroup",
+  aboutCredit: "Créé par Michael Meirovich pour faciliter les achats groupés de poissons d'aquarium.",
+  aboutOpenSource: "FishGroup est open source sur GitHub — tout le monde est invité à contribuer !",
+  aboutWebsiteLink: "michael.meirovich.pro",
+  aboutGithubLink: "Contribuer sur GitHub",
 };
 
 const DICTIONARIES: Record<Locale, Record<TranslationKey, string>> = { en, he, fr };

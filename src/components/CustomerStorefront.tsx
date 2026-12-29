@@ -7,6 +7,7 @@ import { useLanguage } from "@/components/LanguageProvider";
 import { Navbar } from "@/components/Navbar";
 import { BagCard } from "@/components/BagCard";
 import { ClaimFishModal } from "@/components/ClaimFishModal";
+import { AboutFooter } from "@/components/AboutFooter";
 
 type FilterMode = "all" | "open" | "full";
 
@@ -280,6 +281,8 @@ export function CustomerStorefront({
         onClose={() => setSelectedBag(null)}
         onSuccess={handleClaimSuccess}
       />
+
+      <AboutFooter />
     </div>
   );
 }
