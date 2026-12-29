@@ -1,0 +1,31 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+
+# next.js & cloudflare
+/.next/
+/.open-next/
+/.wrangler/
+/out/
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+
+# local secrets & env files
+.env
+.env*.local
+.dev.vars
+
+# local sqlite & uploads
+prisma/*.db
+prisma/*.db-journal
+/uploads/
+public//uploads/*
+!public//uploads/.gitkeep
