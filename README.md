@@ -48,3 +48,15 @@ npx wrangler secret put SESSION_SECRET
 # 3. Build and deploy with OpenNext Cloudflare
 npm run cf:deploy
 ```
+
+## Contributing
+
+Contributions, bug reports, translations, and feature ideas are warmly welcome! FishGroup is maintained by [Michael Meirovich](https://michael.meirovich.pro) and open to everyone.
+
+1. **Fork & branch:** Fork [mmeirovich/fishgroup](https://github.com/mmeirovich/fishgroup) and create a descriptive branch from `main` (e.g. `feat/waitlist` or `fix/rtl-spacing`).
+2. **Run & verify locally:** Set up `.dev.vars` from `.env.example`, run `npm run db:migrate:local` and `npm run dev`, and verify your changes compile cleanly with `npm run cf:build`.
+3. **Keep it trilingual & RTL-friendly:** If you add or change UI text, update all three languages (`en`, `he`, and `fr`) in `src/lib/i18n.ts` and use logical CSS utilities (`ms-*`, `me-*`, `ps-*`, `pe-*`, `text-start`, `text-end`) so Hebrew RTL stays crisp.
+4. **Keep secrets out of git:** Never commit `.dev.vars`, `.env`, or real seller passwords.
+5. **Open a Pull Request:** Push your branch and open a PR targeting `main` with a short summary (and screenshots for UI changes). The `main` branch is protected — all PRs require review and approval from `@mmeirovich` (configured via `.github/CODEOWNERS`) and resolved review conversations before merging.
+
+Not sure where to start? Feel free to open a [GitHub Issue](https://github.com/mmeirovich/fishgroup/issues) to discuss an idea or report a bug first.
