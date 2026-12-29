@@ -28,9 +28,29 @@ export function AboutFooter() {
             />
             <span>{t("aboutTitle")}</span>
           </h2>
-          <p className="text-sm text-slate-600">{t("aboutCredit")}</p>
+          <p className="text-sm text-slate-600">
+            {t("aboutCreditBefore")}
+            <a
+              href={AUTHOR_WEBSITE}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-cyan-800 underline decoration-cyan-400/70 underline-offset-2 transition hover:text-cyan-950 hover:decoration-cyan-700"
+            >
+              {t("aboutAuthorName")}
+            </a>
+            {t("aboutCreditAfter")}
+          </p>
           <p className="text-xs font-medium text-slate-500">
-            {t("aboutOpenSource")}
+            {t("aboutOpenSourceBefore")}
+            <a
+              href={GITHUB_REPO}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-slate-700 underline decoration-slate-400/80 underline-offset-2 transition hover:text-slate-950 hover:decoration-slate-700"
+            >
+              {t("aboutOpenSourceLinkText")}
+            </a>
+            {t("aboutOpenSourceAfter")}
           </p>
         </div>
 

@@ -183,8 +183,12 @@ const en = {
 
   // About footer
   aboutTitle: "About FishGroup",
-  aboutCredit: "Built by Michael Meirovich to make splitting bulk aquarium fish bags effortless.",
-  aboutOpenSource: "FishGroup is open source on GitHub — everyone is invited to contribute!",
+  aboutCreditBefore: "Built by ",
+  aboutAuthorName: "Michael Meirovich",
+  aboutCreditAfter: " to make splitting bulk aquarium fish bags effortless.",
+  aboutOpenSourceBefore: "FishGroup is ",
+  aboutOpenSourceLinkText: "open source on GitHub",
+  aboutOpenSourceAfter: " — everyone is invited to contribute!",
   aboutWebsiteLink: "michael.meirovich.pro",
   aboutGithubLink: "Contribute on GitHub",
 };
@@ -348,8 +352,12 @@ const he: Record<TranslationKey, string> = {
 
   // About footer
   aboutTitle: "אודות FishGroup",
-  aboutCredit: "נבנה ע״י מיכאל מאירוביץ כדי להפוך קניות קבוצתיות של דגי נוי לפשוטות והוגנות.",
-  aboutOpenSource: "הפרויקט בקוד פתוח ב-GitHub — כולם מוזמנים לתרום ולהשתתף!",
+  aboutCreditBefore: "נבנה ע״י ",
+  aboutAuthorName: "מיכאל מאירוביץ",
+  aboutCreditAfter: " כדי להפוך קניות קבוצתיות של דגי נוי לפשוטות והוגנות.",
+  aboutOpenSourceBefore: "הפרויקט ",
+  aboutOpenSourceLinkText: "בקוד פתוח ב-GitHub",
+  aboutOpenSourceAfter: " — כולם מוזמנים לתרום ולהשתתף!",
   aboutWebsiteLink: "michael.meirovich.pro",
   aboutGithubLink: "תרמו ב-GitHub",
 };
@@ -511,8 +519,12 @@ const fr: Record<TranslationKey, string> = {
 
   // About footer
   aboutTitle: "À propos de FishGroup",
-  aboutCredit: "Créé par Michael Meirovich pour faciliter les achats groupés de poissons d'aquarium.",
-  aboutOpenSource: "FishGroup est open source sur GitHub — tout le monde est invité à contribuer !",
+  aboutCreditBefore: "Créé par ",
+  aboutAuthorName: "Michael Meirovich",
+  aboutCreditAfter: " pour faciliter les achats groupés de poissons d'aquarium.",
+  aboutOpenSourceBefore: "FishGroup est ",
+  aboutOpenSourceLinkText: "open source sur GitHub",
+  aboutOpenSourceAfter: " — tout le monde est invité à contribuer !",
   aboutWebsiteLink: "michael.meirovich.pro",
   aboutGithubLink: "Contribuer sur GitHub",
 };
